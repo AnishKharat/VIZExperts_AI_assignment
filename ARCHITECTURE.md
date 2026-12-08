@@ -10,18 +10,18 @@ document describes how to turn it into a metrically correct, production-grade sy
 
 ```mermaid
 flowchart LR
-    A[Capture<br/>calibrated camera(s)<br/>+ optional depth] --> B[Pose estimation<br/>photo ↔ CAD 6-DoF]
-    CAD[(CAD model<br/>STEP / mesh<br/>part tree + tolerances)] --> R[Renderer<br/>RGB + part-ID mask<br/>+ depth at estimated pose]
+    A["Capture<br/>calibrated camera(s)<br/>+ optional depth"] --> B["Pose estimation<br/>photo ↔ CAD 6-DoF"]
+    CAD[("CAD model<br/>STEP / mesh<br/>part tree + tolerances")] --> R["Renderer<br/>RGB + part-ID mask<br/>+ depth at estimated pose"]
     B --> R
-    R --> C[Per-part presence<br/>hypothesis test<br/>with vs without part]
+    R --> C["Per-part presence<br/>hypothesis test<br/>with vs without part"]
     A --> C
-    C -->|present| D[Per-part localisation<br/>segment + local pose refine]
-    D --> E[Measurement<br/>offset, rotation, scale<br/>in mm via calibration]
+    C -->|present| D["Per-part localisation<br/>segment + local pose refine"]
+    D --> E["Measurement<br/>offset, rotation, scale<br/>in mm via calibration"]
     CAD --> E
-    E --> F[Tolerance check<br/>per part, from CAD PMI]
+    E --> F["Tolerance check<br/>per part, from CAD PMI"]
     C -->|absent| F
-    F --> G[Report + overlays<br/>MES / QA dashboard]
-    G -. operator feedback .-> H[(Labelled data)]
+    F --> G["Report + overlays<br/>MES / QA dashboard"]
+    G -. operator feedback .-> H[("Labelled data")]
     H -. retrain thresholds / heads .-> C
 ```
 
