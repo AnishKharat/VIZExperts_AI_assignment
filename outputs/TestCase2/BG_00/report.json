@@ -1,0 +1,295 @@
+{
+  "case": "data\\TestCase2",
+  "photo": "BG_00.png",
+  "registration_ecc": 0.773,
+  "parts": [
+    {
+      "stencil": 2,
+      "part": "Side cover-1",
+      "status": "OK",
+      "presence_score": 0.514,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 15,
+      "part": "Bolts_M10_5",
+      "status": "OK",
+      "presence_score": 0.25,
+      "offset_px": 25.5,
+      "offset_pct_of_size": 18.7,
+      "scale": 0.85
+    },
+    {
+      "stencil": 19,
+      "part": "Bolts_M10_1",
+      "status": "OK",
+      "presence_score": 0.345,
+      "offset_px": 43.0,
+      "offset_pct_of_size": 29.7,
+      "scale": 0.85
+    },
+    {
+      "stencil": 28,
+      "part": "Bolts_M8_4",
+      "status": "OK",
+      "presence_score": 0.475,
+      "offset_px": 3.2,
+      "offset_pct_of_size": 2.4,
+      "scale": 1.0
+    },
+    {
+      "stencil": 29,
+      "part": "Bolts_M8_3",
+      "status": "OK",
+      "presence_score": 0.624,
+      "offset_px": 3.9,
+      "offset_pct_of_size": 3.0,
+      "scale": 1.0
+    },
+    {
+      "stencil": 30,
+      "part": "Bolts_M8_2",
+      "status": "MISSING",
+      "presence_score": -0.069,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 31,
+      "part": "Bolts_M8_1",
+      "status": "MISSING",
+      "presence_score": 0.006,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 32,
+      "part": "Box",
+      "status": "OK",
+      "presence_score": 0.378,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 1,
+      "part": "Side cover 2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 3,
+      "part": "Large_washer-2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 4,
+      "part": "Large_washer-3",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 5,
+      "part": "Large_washer-4",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 6,
+      "part": "Large_washer-5",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 7,
+      "part": "Large_washer-1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 8,
+      "part": "Small_Washer_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 9,
+      "part": "Small_Washer_1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 10,
+      "part": "Nuts_M10_5",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 11,
+      "part": "Nuts_M10_4",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 12,
+      "part": "Nuts_M10_3",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 13,
+      "part": "Nuts_M10_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 14,
+      "part": "Nuts_M10_1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 16,
+      "part": "Bolts_M10_4",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 17,
+      "part": "Bolts_M10_3",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 18,
+      "part": "Bolts_M10_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 20,
+      "part": "Nuts_M8_6",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 21,
+      "part": "Nuts_M8_5",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 22,
+      "part": "Nuts_M8_4",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 23,
+      "part": "Nuts_M8_3",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 24,
+      "part": "Nuts_M8_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 25,
+      "part": "Nuts_M8_1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 26,
+      "part": "Bolts_M8_6",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 27,
+      "part": "Bolts_M8_5",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    }
+  ]
+}

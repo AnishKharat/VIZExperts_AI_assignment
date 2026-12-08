@@ -1,0 +1,33 @@
+stencil,part,status,presence_score,offset_px,offset_pct_of_size,scale
+2,box,OK,0.674,,,
+6,large_washer_5,OK,0.52,22.6,9.7,1.08
+7,large_washer_4,OK,0.63,28.4,10.0,1.0
+8,large_washer_3,OK,0.392,9.3,4.1,1.08
+9,large_washer_2,OK,0.645,11.6,4.6,0.92
+10,large_washer_1,UNCERTAIN,0.053,,,
+16,M8_nuts_3,OK,0.504,,,
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,OK,0.202,34.3,20.1,1.0
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,OK,0.532,14.5,8.0,0.92
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,MISSING,-0.219,,,
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,OK,0.246,34.1,16.1,1.08
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,OK,0.248,33.0,20.8,1.0
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,OK,0.139,,,
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,OK,0.566,,,
+1,side_cover,NOT_VISIBLE_IN_CAD_VIEW,,,,
+3,slanted_plate,NOT_VISIBLE_IN_CAD_VIEW,,,,
+4,small_washer_2,NOT_VISIBLE_IN_CAD_VIEW,,,,
+5,small_washer_1,NOT_VISIBLE_IN_CAD_VIEW,,,,
+11,M10_nuts_5,NOT_VISIBLE_IN_CAD_VIEW,,,,
+12,M10_nuts_4,NOT_VISIBLE_IN_CAD_VIEW,,,,
+13,M10_nuts_3,NOT_VISIBLE_IN_CAD_VIEW,,,,
+14,M10_nuts_2,NOT_VISIBLE_IN_CAD_VIEW,,,,
+15,M10_nuts_1,NOT_VISIBLE_IN_CAD_VIEW,,,,
+17,M8_nuts_6,NOT_VISIBLE_IN_CAD_VIEW,,,,
+18,M8_nuts_5,NOT_VISIBLE_IN_CAD_VIEW,,,,
+19,M8_nuts_4,NOT_VISIBLE_IN_CAD_VIEW,,,,
+20,M8_nuts_1,NOT_VISIBLE_IN_CAD_VIEW,,,,
+21,M8_nuts_2,NOT_VISIBLE_IN_CAD_VIEW,,,,
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,NOT_VISIBLE_IN_CAD_VIEW,,,,
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,NOT_VISIBLE_IN_CAD_VIEW,,,,
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,NOT_VISIBLE_IN_CAD_VIEW,,,,
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,NOT_VISIBLE_IN_CAD_VIEW,,,,

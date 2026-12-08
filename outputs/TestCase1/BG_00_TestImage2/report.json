@@ -1,0 +1,295 @@
+{
+  "case": "data",
+  "photo": "BG_00_TestImage2.png",
+  "registration_ecc": 0.551,
+  "parts": [
+    {
+      "stencil": 2,
+      "part": "box",
+      "status": "OK",
+      "presence_score": 0.674,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 6,
+      "part": "large_washer_5",
+      "status": "OK",
+      "presence_score": 0.52,
+      "offset_px": 22.6,
+      "offset_pct_of_size": 9.7,
+      "scale": 1.08
+    },
+    {
+      "stencil": 7,
+      "part": "large_washer_4",
+      "status": "OK",
+      "presence_score": 0.63,
+      "offset_px": 28.4,
+      "offset_pct_of_size": 10.0,
+      "scale": 1.0
+    },
+    {
+      "stencil": 8,
+      "part": "large_washer_3",
+      "status": "OK",
+      "presence_score": 0.392,
+      "offset_px": 9.3,
+      "offset_pct_of_size": 4.1,
+      "scale": 1.08
+    },
+    {
+      "stencil": 9,
+      "part": "large_washer_2",
+      "status": "OK",
+      "presence_score": 0.645,
+      "offset_px": 11.6,
+      "offset_pct_of_size": 4.6,
+      "scale": 0.92
+    },
+    {
+      "stencil": 10,
+      "part": "large_washer_1",
+      "status": "UNCERTAIN",
+      "presence_score": 0.053,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 16,
+      "part": "M8_nuts_3",
+      "status": "OK",
+      "presence_score": 0.504,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 22,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "status": "OK",
+      "presence_score": 0.202,
+      "offset_px": 34.3,
+      "offset_pct_of_size": 20.1,
+      "scale": 1.0
+    },
+    {
+      "stencil": 23,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "status": "OK",
+      "presence_score": 0.532,
+      "offset_px": 14.5,
+      "offset_pct_of_size": 8.0,
+      "scale": 0.92
+    },
+    {
+      "stencil": 24,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "status": "MISSING",
+      "presence_score": -0.219,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 25,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "status": "OK",
+      "presence_score": 0.246,
+      "offset_px": 34.1,
+      "offset_pct_of_size": 16.1,
+      "scale": 1.08
+    },
+    {
+      "stencil": 26,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "status": "OK",
+      "presence_score": 0.248,
+      "offset_px": 33.0,
+      "offset_pct_of_size": 20.8,
+      "scale": 1.0
+    },
+    {
+      "stencil": 27,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "status": "OK",
+      "presence_score": 0.139,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 32,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "status": "OK",
+      "presence_score": 0.566,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 1,
+      "part": "side_cover",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 3,
+      "part": "slanted_plate",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 4,
+      "part": "small_washer_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 5,
+      "part": "small_washer_1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 11,
+      "part": "M10_nuts_5",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 12,
+      "part": "M10_nuts_4",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 13,
+      "part": "M10_nuts_3",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 14,
+      "part": "M10_nuts_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 15,
+      "part": "M10_nuts_1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 17,
+      "part": "M8_nuts_6",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 18,
+      "part": "M8_nuts_5",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 19,
+      "part": "M8_nuts_4",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 20,
+      "part": "M8_nuts_1",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 21,
+      "part": "M8_nuts_2",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 28,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 29,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 30,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    },
+    {
+      "stencil": 31,
+      "part": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "status": "NOT_VISIBLE_IN_CAD_VIEW",
+      "presence_score": null,
+      "offset_px": null,
+      "offset_pct_of_size": null,
+      "scale": null
+    }
+  ]
+}
