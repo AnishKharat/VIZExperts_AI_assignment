@@ -9,7 +9,7 @@ document describes how to turn it into a metrically correct, production-grade sy
 ## Pipeline
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Capture<br/>calibrated camera(s)<br/>+ optional depth"] --> B["Pose estimation<br/>photo ↔ CAD 6-DoF"]
     CAD[("CAD model<br/>STEP / mesh<br/>part tree + tolerances")] --> R["Renderer<br/>RGB + part-ID mask<br/>+ depth at estimated pose"]
     B --> R
